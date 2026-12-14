@@ -37,7 +37,7 @@ export const FOODS = [
     price: 22.50,
     rating: 4.6,
     time: '20-25 min',
-    image: require('./assets/foods/carbonara.png'),
+    image: require('../assets/foods/carbonara.png'),
     description: 'Creamy parmesan sauce with mushrooms and herbs.'
   },
   {
