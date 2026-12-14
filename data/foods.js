@@ -7,7 +7,7 @@ export const FOODS = [
     price: 18.90,
     rating: 4.8,
     time: '20-25 min',
-    image: require('../assets/foods/burger.png'),
+    image: require('./assets/foods/burger.png'),
     description: 'Juicy beef patty, cheese, lettuce and our house sauce.'
   },
   {
@@ -17,7 +17,7 @@ export const FOODS = [
     price: 15.50,
     rating: 4.7,
     time: '15-20 min',
-    image: require('../assets/foods/chicken-rice.png'),
+    image: require('./assets/foods/chicken-rice.png'),
     description: 'Grilled chicken served with fragrant rice.'
   },
   {
@@ -27,7 +27,7 @@ export const FOODS = [
     price: 26.00,
     rating: 4.9,
     time: '25-30 min',
-    image: require('../assets/foods/pizza.png'),
+    image: require('./assets/foods/pizza.png'),
     description: 'Stone-baked pizza with mozzarella and pepperoni.'
   },
   {
@@ -37,7 +37,7 @@ export const FOODS = [
     price: 22.50,
     rating: 4.6,
     time: '20-25 min',
-    image: require('../assets/foods/carbonara.png'),
+    image: require('./assets/foods/carbonara.png'),
     description: 'Creamy parmesan sauce with mushrooms and herbs.'
   },
   {
@@ -47,7 +47,7 @@ export const FOODS = [
     price: 17.90,
     rating: 4.8,
     time: '20-25 min',
-    image: require('../assets/foods/chicken.png'),
+    image: require('./assets/foods/chicken.png'),
     description: 'Golden crispy chicken with signature dip.'
   },
   {
@@ -57,7 +57,7 @@ export const FOODS = [
     price: 9.90,
     rating: 4.5,
     time: '5-10 min',
-    image: require('../assets/foods/smoothie.png'),
+    image: require('./assets/foods/smoothie.png'),
     description: 'A refreshing blend of seasonal fruits.'
   }
 ];
